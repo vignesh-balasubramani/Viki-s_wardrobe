@@ -16,7 +16,7 @@
    "textures/white-car-tshirt-front.webp",
    "textures/white-car-tshirt-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "blue-tshirt",
@@ -336,7 +336,7 @@
    "textures/white-plain-tshirt-front.webp",
    "textures/white-plain-tshirt-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "white-vangogh-tshirt",
@@ -751,7 +751,7 @@
    "textures/brown-sweater-front.webp",
    "textures/brown-sweater-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "blue-sweater",
@@ -771,7 +771,7 @@
    "textures/blue-sweater-front.webp",
    "textures/blue-sweater-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "camel-sweater",
@@ -792,7 +792,7 @@
    "textures/camel-sweater-front.webp",
    "textures/camel-sweater-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "black-1919-sweatshirt",
@@ -812,7 +812,7 @@
    "textures/black-1919-sweatshirt-front.webp",
    "textures/black-1919-sweatshirt-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "black-turtleneck",
@@ -834,7 +834,7 @@
    "textures/black-turtleneck-front.webp",
    "textures/black-turtleneck-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "grey-cable-turtleneck",
@@ -854,7 +854,7 @@
    "textures/grey-cable-turtleneck-front.webp",
    "textures/grey-cable-turtleneck-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "burgundy-quarter-zip",
@@ -874,7 +874,7 @@
    "textures/burgundy-quarter-zip-front.webp",
    "textures/burgundy-quarter-zip-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "beige-fleece",
@@ -894,7 +894,7 @@
    "textures/beige-fleece-front.webp",
    "textures/beige-fleece-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "landscape-fleece",
@@ -913,7 +913,7 @@
    "textures/landscape-fleece-front.webp",
    "textures/landscape-fleece-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "burgundy-hoodie",
@@ -933,7 +933,7 @@
    "textures/burgundy-hoodie-front.webp",
    "textures/burgundy-hoodie-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "cream-hoodie",
@@ -953,7 +953,7 @@
    "textures/cream-hoodie-front.webp",
    "textures/cream-hoodie-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "white-overshirt",
@@ -974,7 +974,7 @@
    "textures/white-overshirt-front.webp",
    "textures/white-overshirt-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "grey-check-overshirt",
@@ -993,7 +993,7 @@
    "textures/grey-check-overshirt-front.webp",
    "textures/grey-check-overshirt-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "olive-overshirt",
@@ -1014,7 +1014,7 @@
    "textures/olive-overshirt-front.webp",
    "textures/olive-overshirt-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "charcoal-wool-jacket",
@@ -1121,7 +1121,7 @@
    "textures/black-coat-front.webp",
    "textures/black-coat-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "black-vest",
@@ -1141,7 +1141,7 @@
    "textures/black-vest-front.webp",
    "textures/black-vest-back.webp"
   ],
-  "ready": false
+  "ready": true
  },
  {
   "id": "beige-pleated-trousers",
@@ -1444,8 +1444,8 @@
   "shoe": "jordan-flight-court",
   "shape": "shoe_jordan-flight-court",
   "colour": "#17171a",
-  "lace": "#111113",
-  "gloss": 0.25,
+  "lace": "#1e1e21",
+  "gloss": 0.5,
   "occasions": [
    "everyday",
    "evening"
@@ -1486,7 +1486,7 @@
   "shoe": "nike-winflo-10",
   "shape": "shoe_nike-winflo-10",
   "colour": "#1d1d20",
-  "lace": "#17171a",
+  "lace": "#232327",
   "gloss": 0.25,
   "occasions": [
    "sport"
@@ -1572,7 +1572,7 @@
   "shape": "shoe_black-oxfords",
   "colour": "#17171a",
   "lace": "#0d0d0f",
-  "gloss": 1.5,
+  "gloss": 2.2,
   "occasions": [
    "work",
    "formal",
@@ -1619,7 +1619,7 @@
   "shape": "shoe_black-hiking-boots",
   "colour": "#26272a",
   "lace": "#3b2528",
-  "gloss": 0.15,
+  "gloss": 0.35,
   "occasions": [
    "outdoor"
   ],
@@ -1640,7 +1640,7 @@
   "shape": "shoe_black-lace-up-boots",
   "colour": "#1b1b1e",
   "lace": "#121214",
-  "gloss": 0.8,
+  "gloss": 1.4,
   "occasions": [
    "everyday",
    "evening"

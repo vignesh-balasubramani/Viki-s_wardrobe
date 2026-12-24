@@ -11,7 +11,7 @@
 - `demo.html` shows it on white. `?wear=id,id` picks garments.
 - backdrop 'none' is see-through with a soft floor shadow; 'room' is the grey daylight room.
 - With pitch 0 the floor is seen edge on and its shadow shrinks to a line. Use 3 to 6 degrees.
-- Shoes are neutral stand-ins until `wear` is given an item of kind sneakers, shoes or boots.
+- Without shoes in the list, the figure wears the pair named in the option `shoes` (default nike-air-force-1; null for none).
 - Loads only what is worn: shapes/ (one per cut) and textures/ (front and back per garment).
 - Needs a browser with DecompressionStream (Chrome 80, Safari 16.4, Firefox 113 or later).
 - No body measurements are stored here.
