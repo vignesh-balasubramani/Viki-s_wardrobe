@@ -1,5 +1,5 @@
 // Landing page: a loading line draws the frame, then the mannequin zooms in, turns and settles into a flat view.
-const LOOK = ['burgundy-shirt', 'light-blue-jeans'];
+const LOOK = ['burgundy-shirt', 'light-blue-jeans', 'nike-air-force-1'];
 const PATIENCE = 8000, FROM = { angle: -50, fov: 42, height: .5, pitch: 9 }, TO = { angle: 20, fov: .5, height: .9, pitch: 4 }, MOVE = 2400;
 const $ = id => document.getElementById(id);
 const ease = t => t < .5 ? 4 * t ** 3 : 1 - (2 - 2 * t) ** 3 / 2, mix = (a, b, t) => a + (b - a) * t;
