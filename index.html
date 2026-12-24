@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viki's wardrobe</title>
+<meta name="claude:search" content="The landing page of a digital wardrobe website. A thin loading line draws a rounded frame along the edge of a plain white page, then a realistic 3D mannequin zooms in and turns on the left beside the words Let's get dressed up, Viki. A link leads on to all clothes by type, front and back. Also called a virtual closet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="preload" href="fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<main>
+<section id="home" class="hero loading">
+  <svg class="frame" aria-hidden="true"><rect class="track" pathLength="100"/><rect class="bar" id="bar" pathLength="100"/></svg>
+  <div class="stage" id="stage" role="img" aria-label="Mannequin wearing a burgundy button-down shirt and light blue jeans"></div>
+  <div class="words">
+    <h1><span>Let’s get</span> <span>dressed up,</span> <span>Viki</span></h1>
+    <a class="on" href="#clothes">Open the wardrobe<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+<section id="clothes" class="page" hidden>
+  <a class="logo" href="#home"><svg viewBox="0 0 28 22" aria-hidden="true"><path d="M14 8.5c0-2 2.6-2.2 2.6-4.3A2.6 2.6 0 0 0 11.4 4M14 8.500 26 17c1.200.900.600 2.800-.900 2.800H2.900C1.400 19.800.800 17.900 2 17z"/></svg>Viki’s wardrobe</a>
+  <h1>Clothes</h1>
+  <div class="filters" id="filters" role="group" aria-label="Type of clothing"></div>
+  <div class="grid" id="grid"></div>
+</section>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

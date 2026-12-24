@@ -1,0 +1,2 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Mannequin demo</title><style>body{margin:0;background:#fff}#m{height:100vh}</style><div id="m"></div>
+<script type="module">import{createMannequin}from'./mannequin.js';window.m=await createMannequin(document.getElementById('m'),{base:'./'});await m.wear((new URLSearchParams(location.search).get('wear')||'burgundy-shirt,light-blue-jeans').split(','));window.ok=1</script>
