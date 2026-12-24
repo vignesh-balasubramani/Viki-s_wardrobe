@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "white-car-tshirt",
+  "name": "White car T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee_short",
+  "colour": "#f1f2f2",
+  "fit": "regular",
+  "length": "short",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-car-tshirt-front.webp",
+   "textures/white-car-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "blue-tshirt",
+  "name": "Blue T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#6a7892",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/blue-tshirt-front.webp",
+   "textures/blue-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "burgundy-striped-tshirt",
+  "name": "Burgundy striped T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#58252c",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/burgundy-striped-tshirt-front.webp",
+   "textures/burgundy-striped-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "white-daisy-tshirt",
+  "name": "White daisy T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#f1f1f2",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-daisy-tshirt-front.webp",
+   "textures/white-daisy-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "white-kodak-tshirt",
+  "name": "White Kodak T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#f1f1f2",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-kodak-tshirt-front.webp",
+   "textures/white-kodak-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "navy-striped-tshirt",
+  "name": "Navy striped T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#292a35",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/navy-striped-tshirt-front.webp",
+   "textures/navy-striped-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "olive-washed-tshirt",
+  "name": "Washed olive T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#948b7a",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/olive-washed-tshirt-front.webp",
+   "textures/olive-washed-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "taupe-tshirt",
+  "name": "Taupe T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#b9b1a7",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/taupe-tshirt-front.webp",
+   "textures/taupe-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "brown-leaf-tshirt",
+  "name": "Brown leaf print T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#3f2e29",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/brown-leaf-tshirt-front.webp",
+   "textures/brown-leaf-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "burgundy-tokyo-tshirt",
+  "name": "Burgundy Tokyo T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#794042",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/burgundy-tokyo-tshirt-front.webp",
+   "textures/burgundy-tokyo-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "red-ferrari-tshirt",
+  "name": "Red Ferrari T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#cd1d28",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/red-ferrari-tshirt-front.webp",
+   "textures/red-ferrari-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "rust-tshirt",
+  "name": "Rust T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#b65f49",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/rust-tshirt-front.webp",
+   "textures/rust-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "slate-green-tshirt",
+  "name": "Slate green T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#657471",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/slate-green-tshirt-front.webp",
+   "textures/slate-green-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "slate-trim-tshirt",
+  "name": "Slate T-shirt with white trim",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#546565",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/slate-trim-tshirt-front.webp",
+   "textures/slate-trim-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "teal-dragon-tshirt",
+  "name": "Teal dragon T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#687c77",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/teal-dragon-tshirt-front.webp",
+   "textures/teal-dragon-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "white-logo-tshirt",
+  "name": "White Polo logo T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#f0f1f2",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/white-logo-tshirt-front.webp",
+   "textures/white-logo-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "white-plain-tshirt",
+  "name": "Plain white T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee_crop",
+  "colour": "#f0f1f2",
+  "fit": "loose",
+  "length": "short",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/white-plain-tshirt-front.webp",
+   "textures/white-plain-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "white-vangogh-tshirt",
+  "name": "White Van Gogh T-shirt",
+  "kind": "tee",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#e9e9ea",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/white-vangogh-tshirt-front.webp",
+   "textures/white-vangogh-tshirt-back.webp"
+  ]
+ },
+ {
+  "id": "white-polo",
+  "name": "White polo",
+  "kind": "polo",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#f1f2f3",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-polo-front.webp",
+   "textures/white-polo-back.webp"
+  ]
+ },
+ {
+  "id": "dark-green-polo",
+  "name": "Dark green polo",
+  "kind": "polo",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#233934",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "everyday",
+   "evening"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/dark-green-polo-front.webp",
+   "textures/dark-green-polo-back.webp"
+  ]
+ },
+ {
+  "id": "grey-polo",
+  "name": "Grey polo",
+  "kind": "polo",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#838384",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/grey-polo-front.webp",
+   "textures/grey-polo-back.webp"
+  ]
+ },
+ {
+  "id": "red-polo",
+  "name": "Red polo",
+  "kind": "polo",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#c0252d",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/red-polo-front.webp",
+   "textures/red-polo-back.webp"
+  ]
+ },
+ {
+  "id": "cream-knit-polo",
+  "name": "Cream knit polo",
+  "kind": "polo",
+  "slot": "top",
+  "shape": "tee",
+  "colour": "#f0eadb",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening",
+   "work"
+  ],
+  "warmth": "warm",
+  "textures": [
+   "textures/cream-knit-polo-front.webp",
+   "textures/cream-knit-polo-back.webp"
+  ]
+ },
+ {
+  "id": "white-shirt",
+  "name": "White button-down shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#eceded",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "formal",
+   "evening",
+   "celebration"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-shirt-front.webp",
+   "textures/white-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "burgundy-shirt",
+  "name": "Burgundy button-down shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#78242d",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work",
+   "evening",
+   "celebration"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/burgundy-shirt-front.webp",
+   "textures/burgundy-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "black-shirt",
+  "name": "Black shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#252526",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "evening",
+   "formal",
+   "celebration"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-shirt-front.webp",
+   "textures/black-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "check-shirt",
+  "name": "Blue and black check shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#292b2f",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/check-shirt-front.webp",
+   "textures/check-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "black-bird-shirt",
+  "name": "Black bird print shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#232325",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "evening",
+   "celebration",
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-bird-shirt-front.webp",
+   "textures/black-bird-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "black-henley-shirt",
+  "name": "Black henley shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#232325",
+  "fit": "regular",
+  "length": "regular",
+  "collar": "band",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-henley-shirt-front.webp",
+   "textures/black-henley-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "blue-buffalo-shirt",
+  "name": "Blue buffalo check shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#344153",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/blue-buffalo-shirt-front.webp",
+   "textures/blue-buffalo-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "blue-chambray-shirt",
+  "name": "Blue chambray shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#596a82",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/blue-chambray-shirt-front.webp",
+   "textures/blue-chambray-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "blue-gingham-shirt",
+  "name": "Blue gingham shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#646b7c",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/blue-gingham-shirt-front.webp",
+   "textures/blue-gingham-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "brown-leaf-shirt",
+  "name": "Brown leaf print shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#453c3a",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/brown-leaf-shirt-front.webp",
+   "textures/brown-leaf-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "burgundy-pocket-shirt",
+  "name": "Burgundy pocket shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#51252b",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "evening",
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/burgundy-pocket-shirt-front.webp",
+   "textures/burgundy-pocket-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "green-plaid-shirt",
+  "name": "Green plaid shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#3a4a44",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/green-plaid-shirt-front.webp",
+   "textures/green-plaid-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "orange-plaid-shirt",
+  "name": "Orange plaid shirt",
+  "kind": "shirt",
+  "slot": "top",
+  "shape": "shirt",
+  "colour": "#55383d",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/orange-plaid-shirt-front.webp",
+   "textures/orange-plaid-shirt-back.webp"
+  ]
+ },
+ {
+  "id": "brown-sweater",
+  "name": "Brown sweater",
+  "kind": "knit",
+  "slot": "top",
+  "shape": "knit",
+  "colour": "#453532",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work",
+   "evening"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/brown-sweater-front.webp",
+   "textures/brown-sweater-back.webp"
+  ]
+ },
+ {
+  "id": "blue-sweater",
+  "name": "Blue sweater",
+  "kind": "knit",
+  "slot": "top",
+  "shape": "knit",
+  "colour": "#576985",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/blue-sweater-front.webp",
+   "textures/blue-sweater-back.webp"
+  ]
+ },
+ {
+  "id": "camel-sweater",
+  "name": "Camel sweater",
+  "kind": "knit",
+  "slot": "top",
+  "shape": "knit",
+  "colour": "#b28765",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work",
+   "evening"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/camel-sweater-front.webp",
+   "textures/camel-sweater-back.webp"
+  ]
+ },
+ {
+  "id": "black-1919-sweatshirt",
+  "name": "Black 1919 sweatshirt",
+  "kind": "knit",
+  "slot": "top",
+  "shape": "knit",
+  "colour": "#1c1d1e",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/black-1919-sweatshirt-front.webp",
+   "textures/black-1919-sweatshirt-back.webp"
+  ]
+ },
+ {
+  "id": "black-turtleneck",
+  "name": "Black turtleneck",
+  "kind": "roll",
+  "slot": "top",
+  "shape": "knit_high",
+  "colour": "#181818",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "evening",
+   "formal",
+   "everyday"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/black-turtleneck-front.webp",
+   "textures/black-turtleneck-back.webp"
+  ]
+ },
+ {
+  "id": "grey-cable-turtleneck",
+  "name": "Grey cable turtleneck",
+  "kind": "roll",
+  "slot": "top",
+  "shape": "knit_high",
+  "colour": "#72706c",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/grey-cable-turtleneck-front.webp",
+   "textures/grey-cable-turtleneck-back.webp"
+  ]
+ },
+ {
+  "id": "burgundy-quarter-zip",
+  "name": "Burgundy quarter-zip",
+  "kind": "zipneck",
+  "slot": "top",
+  "shape": "knit_high",
+  "colour": "#451c25",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/burgundy-quarter-zip-front.webp",
+   "textures/burgundy-quarter-zip-back.webp"
+  ]
+ },
+ {
+  "id": "beige-fleece",
+  "name": "Beige and black fleece",
+  "kind": "zipneck",
+  "slot": "top",
+  "shape": "knit_high",
+  "colour": "#c6b7a6",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/beige-fleece-front.webp",
+   "textures/beige-fleece-back.webp"
+  ]
+ },
+ {
+  "id": "landscape-fleece",
+  "name": "Landscape print fleece",
+  "kind": "zipneck",
+  "slot": "top",
+  "shape": "knit_high",
+  "colour": "#534b36",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/landscape-fleece-front.webp",
+   "textures/landscape-fleece-back.webp"
+  ]
+ },
+ {
+  "id": "burgundy-hoodie",
+  "name": "Burgundy hoodie",
+  "kind": "hoodie",
+  "slot": "top",
+  "shape": "hoodie",
+  "colour": "#522730",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/burgundy-hoodie-front.webp",
+   "textures/burgundy-hoodie-back.webp"
+  ]
+ },
+ {
+  "id": "cream-hoodie",
+  "name": "Cream hoodie",
+  "kind": "hoodie",
+  "slot": "top",
+  "shape": "hoodie",
+  "colour": "#ece7d9",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/cream-hoodie-front.webp",
+   "textures/cream-hoodie-back.webp"
+  ]
+ },
+ {
+  "id": "white-overshirt",
+  "name": "White overshirt",
+  "kind": "overshirt",
+  "slot": "layer",
+  "shape": "overshirt_open",
+  "colour": "#f1f1ef",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening",
+   "work"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-overshirt-front.webp",
+   "textures/white-overshirt-back.webp"
+  ]
+ },
+ {
+  "id": "grey-check-overshirt",
+  "name": "Grey check overshirt",
+  "kind": "overshirt",
+  "slot": "layer",
+  "shape": "overshirt_open",
+  "colour": "#2c2d33",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/grey-check-overshirt-front.webp",
+   "textures/grey-check-overshirt-back.webp"
+  ]
+ },
+ {
+  "id": "olive-overshirt",
+  "name": "Olive overshirt",
+  "kind": "overshirt",
+  "slot": "layer",
+  "shape": "overshirt_open",
+  "colour": "#575346",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening",
+   "work"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/olive-overshirt-front.webp",
+   "textures/olive-overshirt-back.webp"
+  ]
+ },
+ {
+  "id": "charcoal-wool-jacket",
+  "name": "Charcoal wool jacket",
+  "kind": "jacket",
+  "slot": "layer",
+  "shape": "jacket_open",
+  "colour": "#323234",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "work",
+   "evening"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/charcoal-wool-jacket-front.webp",
+   "textures/charcoal-wool-jacket-back.webp"
+  ]
+ },
+ {
+  "id": "black-denim-jacket",
+  "name": "Black denim jacket",
+  "kind": "jacket",
+  "slot": "layer",
+  "shape": "jacket_open",
+  "colour": "#303031",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-denim-jacket-front.webp",
+   "textures/black-denim-jacket-back.webp"
+  ]
+ },
+ {
+  "id": "green-grey-jacket",
+  "name": "Green and grey jacket",
+  "kind": "jacket",
+  "slot": "layer",
+  "shape": "jacket_open",
+  "colour": "#6c7561",
+  "fit": "regular",
+  "length": "regular",
+  "collar": "hood",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/green-grey-jacket-front.webp",
+   "textures/green-grey-jacket-back.webp"
+  ]
+ },
+ {
+  "id": "grey-blazer",
+  "name": "Grey blazer",
+  "kind": "blazer",
+  "slot": "layer",
+  "shape": "blazer_open",
+  "colour": "#676768",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "formal",
+   "celebration",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/grey-blazer-front.webp",
+   "textures/grey-blazer-back.webp"
+  ]
+ },
+ {
+  "id": "black-coat",
+  "name": "Black coat",
+  "kind": "coat",
+  "slot": "layer",
+  "shape": "coat_open",
+  "colour": "#161616",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "work",
+   "evening",
+   "formal",
+   "celebration",
+   "everyday"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/black-coat-front.webp",
+   "textures/black-coat-back.webp"
+  ]
+ },
+ {
+  "id": "black-vest",
+  "name": "Black quilted vest",
+  "kind": "vest",
+  "slot": "layer",
+  "shape": "vest_open",
+  "colour": "#303031",
+  "fit": "regular",
+  "length": "regular",
+  "occasions": [
+   "everyday",
+   "sport"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/black-vest-front.webp",
+   "textures/black-vest-back.webp"
+  ]
+ },
+ {
+  "id": "beige-pleated-trousers",
+  "name": "Beige pleated trousers",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_loose_none",
+  "colour": "#baa58d",
+  "fit": "loose",
+  "length": "regular",
+  "break": "none",
+  "occasions": [
+   "work",
+   "evening",
+   "celebration",
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/beige-pleated-trousers-front.webp",
+   "textures/beige-pleated-trousers-back.webp"
+  ]
+ },
+ {
+  "id": "black-chinos",
+  "name": "Black chinos",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_full",
+  "colour": "#1d1d1e",
+  "fit": "regular",
+  "length": "regular",
+  "break": "full",
+  "occasions": [
+   "work",
+   "evening",
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-chinos-front.webp",
+   "textures/black-chinos-back.webp"
+  ]
+ },
+ {
+  "id": "brown-chinos",
+  "name": "Brown chinos",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_full",
+  "colour": "#8d6745",
+  "fit": "regular",
+  "length": "regular",
+  "break": "full",
+  "occasions": [
+   "work",
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/brown-chinos-front.webp",
+   "textures/brown-chinos-back.webp"
+  ]
+ },
+ {
+  "id": "cream-corduroy-pants",
+  "name": "Cream corduroy pants",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_loose_half",
+  "colour": "#e5ddcf",
+  "fit": "loose",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "cold",
+  "textures": [
+   "textures/cream-corduroy-pants-front.webp",
+   "textures/cream-corduroy-pants-back.webp"
+  ]
+ },
+ {
+  "id": "grey-dress-trousers",
+  "name": "Grey dress trousers",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_full",
+  "colour": "#666667",
+  "fit": "regular",
+  "length": "regular",
+  "break": "full",
+  "occasions": [
+   "work",
+   "formal",
+   "celebration",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/grey-dress-trousers-front.webp",
+   "textures/grey-dress-trousers-back.webp"
+  ]
+ },
+ {
+  "id": "greygreen-workpants",
+  "name": "Grey-green work pants",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_half",
+  "colour": "#62635c",
+  "fit": "regular",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/greygreen-workpants-front.webp",
+   "textures/greygreen-workpants-back.webp"
+  ]
+ },
+ {
+  "id": "khaki-cargo-pants",
+  "name": "Khaki cargo pants",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_half",
+  "colour": "#bda991",
+  "fit": "regular",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/khaki-cargo-pants-front.webp",
+   "textures/khaki-cargo-pants-back.webp"
+  ]
+ },
+ {
+  "id": "khaki-drawstring-pants",
+  "name": "Khaki drawstring pants",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_half",
+  "colour": "#b2997c",
+  "fit": "regular",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/khaki-drawstring-pants-front.webp",
+   "textures/khaki-drawstring-pants-back.webp"
+  ]
+ },
+ {
+  "id": "sage-chinos",
+  "name": "Sage chinos",
+  "kind": "trousers",
+  "slot": "bottom",
+  "shape": "pants_regular_full",
+  "colour": "#7e7b69",
+  "fit": "regular",
+  "length": "regular",
+  "break": "full",
+  "occasions": [
+   "work",
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/sage-chinos-front.webp",
+   "textures/sage-chinos-back.webp"
+  ]
+ },
+ {
+  "id": "black-ripped-jeans",
+  "name": "Black ripped jeans",
+  "kind": "jeans",
+  "slot": "bottom",
+  "shape": "pants_regular_half",
+  "colour": "#3c3b3c",
+  "fit": "regular",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-ripped-jeans-front.webp",
+   "textures/black-ripped-jeans-back.webp"
+  ]
+ },
+ {
+  "id": "black-wide-jeans",
+  "name": "Black wide jeans",
+  "kind": "jeans",
+  "slot": "bottom",
+  "shape": "pants_loose_half",
+  "colour": "#262627",
+  "fit": "loose",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/black-wide-jeans-front.webp",
+   "textures/black-wide-jeans-back.webp"
+  ]
+ },
+ {
+  "id": "light-blue-jeans",
+  "name": "Light blue jeans",
+  "kind": "jeans",
+  "slot": "bottom",
+  "shape": "pants_regular_half",
+  "colour": "#9dadb8",
+  "fit": "regular",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/light-blue-jeans-front.webp",
+   "textures/light-blue-jeans-back.webp"
+  ]
+ },
+ {
+  "id": "white-cargo-jeans",
+  "name": "White cargo jeans",
+  "kind": "jeans",
+  "slot": "bottom",
+  "shape": "pants_regular_half",
+  "colour": "#eff0f1",
+  "fit": "regular",
+  "length": "regular",
+  "break": "half",
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/white-cargo-jeans-front.webp",
+   "textures/white-cargo-jeans-back.webp"
+  ]
+ }
+]
