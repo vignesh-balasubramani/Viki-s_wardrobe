@@ -7,7 +7,7 @@ The site is plain HTML, CSS and JavaScript with no build step, so GitHub Pages c
 | Path | What it is |
 | --- | --- |
 | `index.html`, `css/`, `js/` | The landing page and the clothes page |
-| `data/garments.json`, `img/clothes/` | The clothes, with a front and back picture each |
+| `mannequin/garments.json`, `img/clothes/` | The clothes and shoes, with a front and back picture each |
 | `mannequin/` | The 3D mannequin and what it wears, see its [README](mannequin/README.md) |
 
 To try it on your computer, run `python3 -m http.server` in this folder and open http://localhost:8000. Opening `index.html` directly doesn't work, because browsers block scripts loaded that way.

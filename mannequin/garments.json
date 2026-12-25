@@ -15,7 +15,8 @@
   "textures": [
    "textures/white-car-tshirt-front.webp",
    "textures/white-car-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "blue-tshirt",
@@ -34,7 +35,8 @@
   "textures": [
    "textures/blue-tshirt-front.webp",
    "textures/blue-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "burgundy-striped-tshirt",
@@ -52,7 +54,8 @@
   "textures": [
    "textures/burgundy-striped-tshirt-front.webp",
    "textures/burgundy-striped-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-daisy-tshirt",
@@ -67,10 +70,15 @@
    "everyday"
   ],
   "warmth": "any",
+  "patch": [
+   0,
+   0.2
+  ],
   "textures": [
    "textures/white-daisy-tshirt-front.webp",
    "textures/white-daisy-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-kodak-tshirt",
@@ -88,7 +96,8 @@
   "textures": [
    "textures/white-kodak-tshirt-front.webp",
    "textures/white-kodak-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "navy-striped-tshirt",
@@ -107,7 +116,8 @@
   "textures": [
    "textures/navy-striped-tshirt-front.webp",
    "textures/navy-striped-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "olive-washed-tshirt",
@@ -126,7 +136,8 @@
   "textures": [
    "textures/olive-washed-tshirt-front.webp",
    "textures/olive-washed-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "taupe-tshirt",
@@ -145,7 +156,8 @@
   "textures": [
    "textures/taupe-tshirt-front.webp",
    "textures/taupe-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "brown-leaf-tshirt",
@@ -163,7 +175,8 @@
   "textures": [
    "textures/brown-leaf-tshirt-front.webp",
    "textures/brown-leaf-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "burgundy-tokyo-tshirt",
@@ -178,10 +191,15 @@
    "everyday"
   ],
   "warmth": "warm",
+  "patch": [
+   0,
+   0.28
+  ],
   "textures": [
    "textures/burgundy-tokyo-tshirt-front.webp",
    "textures/burgundy-tokyo-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "red-ferrari-tshirt",
@@ -199,7 +217,8 @@
   "textures": [
    "textures/red-ferrari-tshirt-front.webp",
    "textures/red-ferrari-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "rust-tshirt",
@@ -217,7 +236,8 @@
   "textures": [
    "textures/rust-tshirt-front.webp",
    "textures/rust-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "slate-green-tshirt",
@@ -235,7 +255,8 @@
   "textures": [
    "textures/slate-green-tshirt-front.webp",
    "textures/slate-green-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "slate-trim-tshirt",
@@ -253,7 +274,8 @@
   "textures": [
    "textures/slate-trim-tshirt-front.webp",
    "textures/slate-trim-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "teal-dragon-tshirt",
@@ -268,10 +290,15 @@
    "everyday"
   ],
   "warmth": "warm",
+  "patch": [
+   -0.1,
+   0.28
+  ],
   "textures": [
    "textures/teal-dragon-tshirt-front.webp",
    "textures/teal-dragon-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-logo-tshirt",
@@ -289,7 +316,8 @@
   "textures": [
    "textures/white-logo-tshirt-front.webp",
    "textures/white-logo-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-plain-tshirt",
@@ -307,7 +335,8 @@
   "textures": [
    "textures/white-plain-tshirt-front.webp",
    "textures/white-plain-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-vangogh-tshirt",
@@ -322,10 +351,15 @@
    "everyday"
   ],
   "warmth": "warm",
+  "patch": [
+   0.1,
+   0.28
+  ],
   "textures": [
    "textures/white-vangogh-tshirt-front.webp",
    "textures/white-vangogh-tshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-polo",
@@ -345,7 +379,8 @@
   "textures": [
    "textures/white-polo-front.webp",
    "textures/white-polo-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "dark-green-polo",
@@ -365,7 +400,8 @@
   "textures": [
    "textures/dark-green-polo-front.webp",
    "textures/dark-green-polo-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "grey-polo",
@@ -384,7 +420,8 @@
   "textures": [
    "textures/grey-polo-front.webp",
    "textures/grey-polo-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "red-polo",
@@ -402,7 +439,8 @@
   "textures": [
    "textures/red-polo-front.webp",
    "textures/red-polo-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "cream-knit-polo",
@@ -422,7 +460,8 @@
   "textures": [
    "textures/cream-knit-polo-front.webp",
    "textures/cream-knit-polo-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-shirt",
@@ -443,7 +482,8 @@
   "textures": [
    "textures/white-shirt-front.webp",
    "textures/white-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "burgundy-shirt",
@@ -464,7 +504,8 @@
   "textures": [
    "textures/burgundy-shirt-front.webp",
    "textures/burgundy-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-shirt",
@@ -485,7 +526,8 @@
   "textures": [
    "textures/black-shirt-front.webp",
    "textures/black-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "check-shirt",
@@ -503,7 +545,8 @@
   "textures": [
    "textures/check-shirt-front.webp",
    "textures/check-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-bird-shirt",
@@ -523,7 +566,8 @@
   "textures": [
    "textures/black-bird-shirt-front.webp",
    "textures/black-bird-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-henley-shirt",
@@ -543,7 +587,8 @@
   "textures": [
    "textures/black-henley-shirt-front.webp",
    "textures/black-henley-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "blue-buffalo-shirt",
@@ -561,7 +606,8 @@
   "textures": [
    "textures/blue-buffalo-shirt-front.webp",
    "textures/blue-buffalo-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "blue-chambray-shirt",
@@ -577,10 +623,15 @@
    "work"
   ],
   "warmth": "any",
+  "patch": [
+   0.1,
+   0.28
+  ],
   "textures": [
    "textures/blue-chambray-shirt-front.webp",
    "textures/blue-chambray-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "blue-gingham-shirt",
@@ -599,7 +650,8 @@
   "textures": [
    "textures/blue-gingham-shirt-front.webp",
    "textures/blue-gingham-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "brown-leaf-shirt",
@@ -618,7 +670,8 @@
   "textures": [
    "textures/brown-leaf-shirt-front.webp",
    "textures/brown-leaf-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "burgundy-pocket-shirt",
@@ -638,7 +691,8 @@
   "textures": [
    "textures/burgundy-pocket-shirt-front.webp",
    "textures/burgundy-pocket-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "green-plaid-shirt",
@@ -656,7 +710,8 @@
   "textures": [
    "textures/green-plaid-shirt-front.webp",
    "textures/green-plaid-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "orange-plaid-shirt",
@@ -674,7 +729,8 @@
   "textures": [
    "textures/orange-plaid-shirt-front.webp",
    "textures/orange-plaid-shirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "brown-sweater",
@@ -694,7 +750,8 @@
   "textures": [
    "textures/brown-sweater-front.webp",
    "textures/brown-sweater-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "blue-sweater",
@@ -713,7 +770,8 @@
   "textures": [
    "textures/blue-sweater-front.webp",
    "textures/blue-sweater-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "camel-sweater",
@@ -733,7 +791,8 @@
   "textures": [
    "textures/camel-sweater-front.webp",
    "textures/camel-sweater-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-1919-sweatshirt",
@@ -752,7 +811,8 @@
   "textures": [
    "textures/black-1919-sweatshirt-front.webp",
    "textures/black-1919-sweatshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-turtleneck",
@@ -773,7 +833,8 @@
   "textures": [
    "textures/black-turtleneck-front.webp",
    "textures/black-turtleneck-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "grey-cable-turtleneck",
@@ -792,7 +853,8 @@
   "textures": [
    "textures/grey-cable-turtleneck-front.webp",
    "textures/grey-cable-turtleneck-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "burgundy-quarter-zip",
@@ -811,7 +873,8 @@
   "textures": [
    "textures/burgundy-quarter-zip-front.webp",
    "textures/burgundy-quarter-zip-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "beige-fleece",
@@ -830,7 +893,8 @@
   "textures": [
    "textures/beige-fleece-front.webp",
    "textures/beige-fleece-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "landscape-fleece",
@@ -848,7 +912,8 @@
   "textures": [
    "textures/landscape-fleece-front.webp",
    "textures/landscape-fleece-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "burgundy-hoodie",
@@ -867,7 +932,8 @@
   "textures": [
    "textures/burgundy-hoodie-front.webp",
    "textures/burgundy-hoodie-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "cream-hoodie",
@@ -886,7 +952,8 @@
   "textures": [
    "textures/cream-hoodie-front.webp",
    "textures/cream-hoodie-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-overshirt",
@@ -906,7 +973,8 @@
   "textures": [
    "textures/white-overshirt-front.webp",
    "textures/white-overshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "grey-check-overshirt",
@@ -924,7 +992,8 @@
   "textures": [
    "textures/grey-check-overshirt-front.webp",
    "textures/grey-check-overshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "olive-overshirt",
@@ -944,7 +1013,8 @@
   "textures": [
    "textures/olive-overshirt-front.webp",
    "textures/olive-overshirt-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "charcoal-wool-jacket",
@@ -964,7 +1034,8 @@
   "textures": [
    "textures/charcoal-wool-jacket-front.webp",
    "textures/charcoal-wool-jacket-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-denim-jacket",
@@ -983,7 +1054,8 @@
   "textures": [
    "textures/black-denim-jacket-front.webp",
    "textures/black-denim-jacket-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "green-grey-jacket",
@@ -1003,7 +1075,8 @@
   "textures": [
    "textures/green-grey-jacket-front.webp",
    "textures/green-grey-jacket-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "grey-blazer",
@@ -1024,7 +1097,8 @@
   "textures": [
    "textures/grey-blazer-front.webp",
    "textures/grey-blazer-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-coat",
@@ -1046,7 +1120,8 @@
   "textures": [
    "textures/black-coat-front.webp",
    "textures/black-coat-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-vest",
@@ -1065,7 +1140,8 @@
   "textures": [
    "textures/black-vest-front.webp",
    "textures/black-vest-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "beige-pleated-trousers",
@@ -1087,7 +1163,8 @@
   "textures": [
    "textures/beige-pleated-trousers-front.webp",
    "textures/beige-pleated-trousers-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-chinos",
@@ -1108,7 +1185,8 @@
   "textures": [
    "textures/black-chinos-front.webp",
    "textures/black-chinos-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "brown-chinos",
@@ -1129,7 +1207,8 @@
   "textures": [
    "textures/brown-chinos-front.webp",
    "textures/brown-chinos-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "cream-corduroy-pants",
@@ -1148,7 +1227,8 @@
   "textures": [
    "textures/cream-corduroy-pants-front.webp",
    "textures/cream-corduroy-pants-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "grey-dress-trousers",
@@ -1170,7 +1250,8 @@
   "textures": [
    "textures/grey-dress-trousers-front.webp",
    "textures/grey-dress-trousers-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "greygreen-workpants",
@@ -1189,7 +1270,8 @@
   "textures": [
    "textures/greygreen-workpants-front.webp",
    "textures/greygreen-workpants-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "khaki-cargo-pants",
@@ -1208,7 +1290,8 @@
   "textures": [
    "textures/khaki-cargo-pants-front.webp",
    "textures/khaki-cargo-pants-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "khaki-drawstring-pants",
@@ -1227,7 +1310,8 @@
   "textures": [
    "textures/khaki-drawstring-pants-front.webp",
    "textures/khaki-drawstring-pants-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "sage-chinos",
@@ -1247,7 +1331,8 @@
   "textures": [
    "textures/sage-chinos-front.webp",
    "textures/sage-chinos-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-ripped-jeans",
@@ -1267,7 +1352,8 @@
   "textures": [
    "textures/black-ripped-jeans-front.webp",
    "textures/black-ripped-jeans-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "black-wide-jeans",
@@ -1287,7 +1373,8 @@
   "textures": [
    "textures/black-wide-jeans-front.webp",
    "textures/black-wide-jeans-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "light-blue-jeans",
@@ -1306,7 +1393,8 @@
   "textures": [
    "textures/light-blue-jeans-front.webp",
    "textures/light-blue-jeans-back.webp"
-  ]
+  ],
+  "ready": true
  },
  {
   "id": "white-cargo-jeans",
@@ -1325,6 +1413,244 @@
   "textures": [
    "textures/white-cargo-jeans-front.webp",
    "textures/white-cargo-jeans-back.webp"
-  ]
+  ],
+  "ready": true
+ },
+ {
+  "id": "new-balance-878",
+  "name": "New Balance 878",
+  "kind": "sneakers",
+  "slot": "shoes",
+  "shoe": "new-balance-878",
+  "shape": "shoe_new-balance-878",
+  "colour": "#5b5b5c",
+  "lace": "#cfc0b6",
+  "gloss": 0.25,
+  "occasions": [
+   "everyday"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/new-balance-878-front.webp",
+   "textures/new-balance-878-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "jordan-flight-court",
+  "name": "Jordan Flight Court",
+  "kind": "sneakers",
+  "slot": "shoes",
+  "shoe": "jordan-flight-court",
+  "shape": "shoe_jordan-flight-court",
+  "colour": "#17171a",
+  "lace": "#1e1e21",
+  "gloss": 0.5,
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/jordan-flight-court-front.webp",
+   "textures/jordan-flight-court-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "adidas-spezial",
+  "name": "Adidas Handball Spezial",
+  "kind": "sneakers",
+  "slot": "shoes",
+  "shoe": "adidas-spezial",
+  "shape": "shoe_adidas-spezial",
+  "colour": "#7b675b",
+  "lace": "#f2f3f1",
+  "gloss": 0.25,
+  "occasions": [
+   "everyday",
+   "work"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/adidas-spezial-front.webp",
+   "textures/adidas-spezial-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "nike-winflo-10",
+  "name": "Nike Winflo 10",
+  "kind": "sneakers",
+  "slot": "shoes",
+  "shoe": "nike-winflo-10",
+  "shape": "shoe_nike-winflo-10",
+  "colour": "#1d1d20",
+  "lace": "#232327",
+  "gloss": 0.25,
+  "occasions": [
+   "sport"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/nike-winflo-10-front.webp",
+   "textures/nike-winflo-10-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "salomon-outrise",
+  "name": "Salomon Outrise GTX",
+  "kind": "sneakers",
+  "slot": "shoes",
+  "shoe": "salomon-outrise",
+  "shape": "shoe_salomon-outrise",
+  "colour": "#2f5a50",
+  "lace": "#2a2528",
+  "gloss": 0.25,
+  "occasions": [
+   "outdoor"
+  ],
+  "warmth": "any",
+  "textures": [
+   "textures/salomon-outrise-front.webp",
+   "textures/salomon-outrise-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "nike-air-force-1",
+  "name": "Nike Air Force 1",
+  "kind": "sneakers",
+  "slot": "shoes",
+  "shoe": "nike-air-force-1",
+  "shape": "shoe_nike-air-force-1",
+  "colour": "#f7f7f8",
+  "lace": "#fbfbfb",
+  "gloss": 0.4,
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "any",
+  "lookalike": true,
+  "textures": [
+   "textures/nike-air-force-1-front.webp",
+   "textures/nike-air-force-1-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "green-suede-loafers",
+  "name": "Green suede loafers",
+  "kind": "shoes",
+  "slot": "shoes",
+  "shoe": "green-suede-loafers",
+  "shape": "shoe_green-suede-loafers",
+  "colour": "#7f7f5d",
+  "lace": "",
+  "gloss": 0.1,
+  "occasions": [
+   "everyday",
+   "work",
+   "evening"
+  ],
+  "warmth": "any",
+  "lookalike": true,
+  "textures": [
+   "textures/green-suede-loafers-front.webp",
+   "textures/green-suede-loafers-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "black-oxfords",
+  "name": "Black Oxfords",
+  "kind": "shoes",
+  "slot": "shoes",
+  "shoe": "black-oxfords",
+  "shape": "shoe_black-oxfords",
+  "colour": "#17171a",
+  "lace": "#0d0d0f",
+  "gloss": 2.2,
+  "occasions": [
+   "work",
+   "formal",
+   "celebration",
+   "evening"
+  ],
+  "warmth": "any",
+  "lookalike": true,
+  "textures": [
+   "textures/black-oxfords-front.webp",
+   "textures/black-oxfords-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "tan-brogues",
+  "name": "Tan brogues",
+  "kind": "shoes",
+  "slot": "shoes",
+  "shoe": "tan-brogues",
+  "shape": "shoe_tan-brogues",
+  "colour": "#7d4526",
+  "lace": "#3a2a20",
+  "gloss": 1.1,
+  "occasions": [
+   "work",
+   "evening",
+   "celebration"
+  ],
+  "warmth": "any",
+  "lookalike": true,
+  "textures": [
+   "textures/tan-brogues-front.webp",
+   "textures/tan-brogues-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "black-hiking-boots",
+  "name": "Quechua hiking boots",
+  "kind": "boots",
+  "slot": "shoes",
+  "shoe": "black-hiking-boots",
+  "shape": "shoe_black-hiking-boots",
+  "colour": "#26272a",
+  "lace": "#3b2528",
+  "gloss": 0.35,
+  "occasions": [
+   "outdoor"
+  ],
+  "warmth": "cold",
+  "lookalike": true,
+  "textures": [
+   "textures/black-hiking-boots-front.webp",
+   "textures/black-hiking-boots-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "black-lace-up-boots",
+  "name": "Black lace-up boots",
+  "kind": "boots",
+  "slot": "shoes",
+  "shoe": "black-lace-up-boots",
+  "shape": "shoe_black-lace-up-boots",
+  "colour": "#1b1b1e",
+  "lace": "#121214",
+  "gloss": 1.4,
+  "occasions": [
+   "everyday",
+   "evening"
+  ],
+  "warmth": "cold",
+  "lookalike": true,
+  "textures": [
+   "textures/black-lace-up-boots-front.webp",
+   "textures/black-lace-up-boots-back.webp"
+  ],
+  "ready": true
  }
 ]
