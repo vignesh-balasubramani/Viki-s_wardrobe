@@ -1228,6 +1228,7 @@
    "textures/cream-corduroy-pants-front.webp",
    "textures/cream-corduroy-pants-back.webp"
   ],
+  "elastic": true,
   "ready": true
  },
  {
@@ -1311,6 +1312,7 @@
    "textures/khaki-drawstring-pants-front.webp",
    "textures/khaki-drawstring-pants-back.webp"
   ],
+  "elastic": true,
   "ready": true
  },
  {
@@ -1650,6 +1652,56 @@
   "textures": [
    "textures/black-lace-up-boots-front.webp",
    "textures/black-lace-up-boots-back.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "tan-leather-belt",
+  "name": "Tan leather belt",
+  "kind": "belt",
+  "slot": "belt",
+  "belt": "tan-leather-belt",
+  "shape": "belt_tan-leather-belt",
+  "colour": "#7d4a30",
+  "gloss": 0.8,
+  "shine": 5,
+  "occasions": [
+   "everyday",
+   "work",
+   "evening",
+   "formal",
+   "celebration"
+  ],
+  "warmth": "any",
+  "lookalike": true,
+  "textures": [
+   "textures/tan-leather-belt-front.webp",
+   "textures/tan-leather-belt-front.webp"
+  ],
+  "ready": true
+ },
+ {
+  "id": "black-leather-belt",
+  "name": "Black leather belt",
+  "kind": "belt",
+  "slot": "belt",
+  "belt": "black-leather-belt",
+  "shape": "belt_black-leather-belt",
+  "colour": "#1b1b1e",
+  "gloss": 1.1,
+  "shine": 3,
+  "occasions": [
+   "everyday",
+   "work",
+   "evening",
+   "formal",
+   "celebration"
+  ],
+  "warmth": "any",
+  "lookalike": true,
+  "textures": [
+   "textures/black-leather-belt-front.webp",
+   "textures/black-leather-belt-front.webp"
   ],
   "ready": true
  }

@@ -1,7 +1,7 @@
 const $ = id => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const pic = (id, side, className) => el('img', { src: `img/clothes/${id}-${side}.webp`, alt: '', className, loading: 'lazy', decoding: 'async' });
-const TYPES = { All: null, 'T-shirts': ['tee'], Polos: ['polo'], Shirts: ['shirt'], 'Knits and sweats': ['knit', 'roll', 'zipneck', 'hoodie'], 'Jackets and layers': ['overshirt', 'vest', 'jacket', 'blazer', 'coat'], Pants: ['trousers', 'jeans'], Shoes: ['sneakers', 'shoes', 'boots'] };
+const TYPES = { All: null, 'T-shirts': ['tee'], Polos: ['polo'], Shirts: ['shirt'], 'Knits and sweats': ['knit', 'roll', 'zipneck', 'hoodie'], 'Jackets and layers': ['overshirt', 'vest', 'jacket', 'blazer', 'coat'], Pants: ['trousers', 'jeans'], Shoes: ['sneakers', 'shoes', 'boots'], Belts: ['belt'] };
 const ORDER = Object.values(TYPES).flat().filter(Boolean);
 let garments;
 
